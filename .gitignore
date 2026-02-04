@@ -1,0 +1,69 @@
+# .gitignore — ignore data but keep scripts
+# ✅ Intention: ignore data files & folders (large/binary/datasets) while allowing scripts and notebooks to be committed
+
+# Python & common editor/OS files
+venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Ignore directories commonly used for datasets and downloads (anywhere in repo)
+**/data/
+**/data/**
+**/downloads/
+**/downloads/**
+downloads_trouw/
+rd1_data/
+Smaller project trouw NRC/
+
+# Ignore common large/binary/data file types
+*.nc
+*.h5
+*.hdf5
+*.parquet
+*.feather
+*.tif
+*.tiff
+*.zip
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.sqlite
+*.db
+*.mat
+*.grb
+*.grib
+*.csv
+
+# Ignore JSON files in data/downloads folders (but not top-level config JSONs)
+**/data/**/*.json
+**/downloads/**/*.json
+
+# --- Exceptions: keep scripts and notebooks everywhere (including inside ignored folders)
+!**/*.py
+!**/*.ipynb
+!**/*.R
+
+# Unignore directories so Git can see the script files inside them
+!**/data/**/
+!**/downloads/**/
+
+# Keep project metadata and docs
+!README*
+!LICENSE
+!pyproject.toml
+!setup.cfg
+!setup.py
+!requirements*.txt
+
+# Local build artifacts
+dist/
+build/
+*.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,23 @@
+#Minimimal hydro climinate input signals
+
+#Tempatures
+#Insufficent precipation
+#Increased evaporative demand
+#early melting of snow
+
+#studies
+SPI [KNMI]
+SPEI [ KNMI]
+SPE24 [KNMI]
+and STI [KNMI]
+#Avergage
+
+deep-layer soil moisture [ERA5-land]/SGI
+
+#Alot
+
+Step 1. Make a model based on KNMI DATA. Grid based model. Get an MVP GOING.
+
+
+# Focus , on making index + SPI
+# Also add AAR PopR
